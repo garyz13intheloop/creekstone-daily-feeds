@@ -13,7 +13,7 @@
 ![Karpo Land](https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format)
 
 **关键词**：Agent
-**票数**: 🔺332
+**票数**: 🔺369
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -29,7 +29,7 @@
 ![Krisp Voice Isolation API](https://ph-files.imgix.net/ba05bb45-f3e6-4ad6-9eaa-2b875b68c90b.jpeg?auto=format)
 
 **关键词**：Agent
-**票数**: 🔺273
+**票数**: 🔺314
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -45,7 +45,7 @@
 ![tiun Revenue Agent](https://ph-files.imgix.net/9c6c7006-2db3-4366-b635-2c856689a95b.png?auto=format)
 
 **关键词**：
-**票数**: 🔺271
+**票数**: 🔺297
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -61,7 +61,7 @@
 ![SciSpace API](https://ph-files.imgix.net/7db09163-ac22-43be-9689-7a3c40df4d5a.png?auto=format)
 
 **关键词**：
-**票数**: 🔺210
+**票数**: 🔺233
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -77,7 +77,7 @@
 ![Agent Max by Animaker](https://ph-files.imgix.net/3239420e-0371-41f1-8a4d-60a1955d82b1.png?auto=format)
 
 **关键词**：
-**票数**: 🔺196
+**票数**: 🔺224
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -93,7 +93,7 @@
 ![Supercedric](https://ph-files.imgix.net/launch-image-uploads/1283f6f2-def5-474f-b3d3-9660135dd853/13f50f95fa9c9b16a8b07646d3e13e8f7b89070369ab170f7b81e456493a9426.png?auto=format)
 
 **关键词**：
-**票数**: 🔺187
+**票数**: 🔺210
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -109,7 +109,7 @@
 ![CtrlOps 2.0](https://ph-files.imgix.net/800eb33c-dc28-4623-ab34-1fc97fda49db.jpeg?auto=format)
 
 **关键词**：Agent
-**票数**: 🔺166
+**票数**: 🔺176
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -125,7 +125,7 @@
 ![Claude Widgets](https://ph-files.imgix.net/launch-image-uploads/5c5a827a-c93a-4790-bf7e-a6b69a091d9a/b8cf474c0b31bd577da9329b6a614837975811fd191f2a99d8c9b55f5c151b33.png?auto=format)
 
 **关键词**：
-**票数**: 🔺152
+**票数**: 🔺167
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -141,7 +141,7 @@
 ![notarity](https://ph-files.imgix.net/9a01ce4f-ce86-4772-b7e1-bc73868cbbfd.png?auto=format)
 
 **关键词**：
-**票数**: 🔺143
+**票数**: 🔺165
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -157,7 +157,7 @@
 ![Skydive in ChatGPT](https://ph-files.imgix.net/launch-image-uploads/c9a86511-581a-4000-be15-8f44d13e167e/8b539be249190fa30915ec9ae73e412174f23c5a3eb739180ef3dd65b02a03e4.jpeg?auto=format)
 
 **关键词**：
-**票数**: 🔺142
+**票数**: 🔺155
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -173,7 +173,7 @@
 ![MailCheap](https://ph-files.imgix.net/launch-image-uploads/77903ae7-a702-4867-a798-4883e50ce7bf/77f765d53e91eccc9a37a0d681fa40a2d088788f539b3fac902ad8b65bf1f9be.png?auto=format)
 
 **关键词**：API
-**票数**: 🔺140
+**票数**: 🔺154
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -189,7 +189,7 @@
 ![Cloudflare Clef 2](https://ph-files.imgix.net/dca1ef7f-3790-4690-87b0-49dbd5d758fe.png?auto=format)
 
 **关键词**：
-**票数**: 🔺123
+**票数**: 🔺130
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -204,8 +204,8 @@
 
 ![Stack Overflow for Agents](https://ph-files.imgix.net/launch-image-uploads/c3d20899-8f73-486c-a87d-1a24bd23d825/f3c920c41e69d57dbb15ca1db7d1be7d437a654dcc4997e2bc55c1272c37f29d.jpeg?auto=format)
 
-**关键词**：API, Agent
-**票数**: 🔺109
+**关键词**：Agent, API
+**票数**: 🔺114
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -221,7 +221,7 @@
 ![Nekt](https://ph-files.imgix.net/6c194804-cb92-4321-8bc3-61f00d363a14.png?auto=format)
 
 **关键词**：Agent
-**票数**: 🔺105
+**票数**: 🔺113
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -237,7 +237,7 @@
 ![Unite MCP](https://ph-files.imgix.net/73d0e6d1-4665-43a9-89dc-98f9a58fc1c7.jpeg?auto=format)
 
 **关键词**：
-**票数**: 🔺101
+**票数**: 🔺108
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -253,14 +253,46 @@
 ![Stoic Browser](https://ph-files.imgix.net/launch-image-uploads/f009f63d-b2fb-44ff-9a45-215e3f892ab9/f234bed0e47ac323832cafa4bdc86e3fbc35819b6b405089355e13dda2f645d6.png?auto=format)
 
 **关键词**：
-**票数**: 🔺98
+**票数**: 🔺100
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
 
 ---
 
-## [17. postmote](https://www.producthunt.com/products/postmote?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+## [17. LILY](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：Deploy C, C++, JS and Rust apps without Docker or Kubernetes
+**介绍**：LILY runs your app on bare metal, still in the cloud. Point it at a repo or run lly deploy. 0 YAML. 0 Docker. 0 kubectl. LILY splits the app into functions and scales each one on its own load. Nothing idles, and you pay for what actually ran. C, C++ and Rust run in full. Most JavaScript runs too, Next.js included. EU customers can stay on servers in Germany. Early Beta: start on the free tier, no card. Paid plans from €3.90/mo.
+**产品网站**: [立即访问](https://www.producthunt.com/r/AVECVMIDLFFRQF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+
+![LILY](https://ph-files.imgix.net/4b52789a-2f5c-40d5-a922-7540eda1df3e.jpeg?auto=format)
+
+**关键词**：
+**票数**: 🔺96
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+**评分**：0
+
+---
+
+## [18. Klex Bots](https://www.producthunt.com/products/klex-bots?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：Open Source AI Teammates for your Business
+**介绍**：Meet Klex Bots: AI teammates with their own identities and memory. Give a bot a task in the tools your team connects, and it can work alongside people and other bots. Connect the apps and computers it needs and configure access in those services. Klex is open source and can be self-hosted.
+**产品网站**: [立即访问](https://www.producthunt.com/r/CIASUI5JG64SXE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/klex-bots?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+
+![Klex Bots](https://ph-files.imgix.net/4edab3da-6ae5-42bf-a7d9-36ef0fe5644d.png?auto=format)
+
+**关键词**：
+**票数**: 🔺90
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+**评分**：0
+
+---
+
+## [19. postmote](https://www.producthunt.com/products/postmote?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 **标语**：Give your AI agent its own email inbox
 **介绍**：Stop copying verification codes into chat. With Postmote, your AI agent creates its own email address, reads codes and magic links, and finishes signups without access to your personal inbox. Try it free with one prompt, or connect via CLI, MCP, or API. Claim your agent to keep its address and get up to 3 inboxes on the free plan.
 **产品网站**: [立即访问](https://www.producthunt.com/r/MXVEFXHPZ6FDWH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
@@ -276,7 +308,7 @@
 
 ---
 
-## [18. Sakana Code](https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+## [20. Sakana Code](https://www.producthunt.com/products/sakana-fugu?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 **标语**：A coding agent built for Sakana Fugu Max
 **介绍**：Sakana Code uses Fugu Max v2 to distribute coding tasks across specialized models. You can customize everything from the system prompt to the agent loop itself. Available as a Mac app and a CLI for macOS and Linux.
 **产品网站**: [立即访问](https://www.producthunt.com/r/UB3WL77VOCJLAA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
@@ -292,38 +324,6 @@
 
 ---
 
-## [19. Klex Bots](https://www.producthunt.com/products/klex-bots?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：Open Source AI Teammates for your Business
-**介绍**：Meet Klex Bots: AI teammates with their own identities and memory. Give a bot a task in the tools your team connects, and it can work alongside people and other bots. Connect the apps and computers it needs and configure access in those services. Klex is open source and can be self-hosted.
-**产品网站**: [立即访问](https://www.producthunt.com/r/CIASUI5JG64SXE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/klex-bots?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-
-![Klex Bots](https://ph-files.imgix.net/4edab3da-6ae5-42bf-a7d9-36ef0fe5644d.png?auto=format)
-
-**关键词**：
-**票数**: 🔺87
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-**评分**：0
-
----
-
-## [20. LILY](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：Deploy C, C++, JS and Rust apps without Docker or Kubernetes
-**介绍**：LILY runs your app on bare metal, still in the cloud. Point it at a repo or run lly deploy. 0 YAML. 0 Docker. 0 kubectl. LILY splits the app into functions and scales each one on its own load. Nothing idles, and you pay for what actually ran. C, C++ and Rust run in full. Most JavaScript runs too, Next.js included. EU customers can stay on servers in Germany. Early Beta: start on the free tier, no card. Paid plans from €3.90/mo.
-**产品网站**: [立即访问](https://www.producthunt.com/r/AVECVMIDLFFRQF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/lily-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-
-![LILY](https://ph-files.imgix.net/4b52789a-2f5c-40d5-a922-7540eda1df3e.jpeg?auto=format)
-
-**关键词**：
-**票数**: 🔺86
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-**评分**：0
-
----
-
 ## [21. Rook-1](https://www.producthunt.com/products/staysecure-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 **标语**：Always on security agents that find + fix risks in your code
 **介绍**：AI tools ship apps faster than anyone can review them. Rook-1 is an AI security engineer for founders with no security hire: connect your repo and it finds real risks, investigates each one with evidence, explains the impact, and opens a fix PR only when it can prove the issue is closed. Covers secrets, dependencies, code sinks, misconfig, auth and IDOR across Next.js, Node, Laravel, FastAPI, Go, Rust, WordPress and Supabase.
@@ -332,7 +332,7 @@
 
 ![Rook-1](https://ph-files.imgix.net/23e2bf0b-d441-49d8-aec1-0de3d8667357.jpeg?auto=format)
 
-**关键词**：API, Agent
+**关键词**：Agent, API
 **票数**: 🔺84
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
@@ -364,8 +364,8 @@
 
 ![AgentJam](https://ph-files.imgix.net/10c212fb-9177-4f2e-afaa-29ce23b26e58.png?auto=format)
 
-**关键词**：SDK, RAG, Agent
-**票数**: 🔺75
+**关键词**：SDK, Agent, RAG
+**票数**: 🔺76
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
@@ -388,23 +388,55 @@
 
 ---
 
-## [25. Nuv1](https://www.producthunt.com/products/nuv1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：A DIY pocket AI companion with a temperament of its own
-**介绍**：Free firmware turning a ~$50 Waveshare ESP32-S3-Touch-AMOLED-1.75C into a pocket companion drawn live on the chip, with a tiny on-device neural net for moods and temperament. Voice notes, clock, weather, chat via free iPhone app. No account. No subscription.
-**产品网站**: [立即访问](https://www.producthunt.com/r/JR2EOYEMU7HBDC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/nuv1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+## [25. Yoob](https://www.producthunt.com/products/yoob?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：Siri reimagined: a live avatar that runs your Mac by voice
+**介绍**：You think faster than you type, and you feel more than you say. Astrid gets both. She lives on your Mac with a real face, a voice full of emotion and ears that catch your tone. Talk and she answers out loud. She takes meeting notes, controls your whole Mac by voice, gets things done or just keeps you company. The breakthrough: her brain, voice, ears and face can all run on your Mac, even offline. Her ears rank #1 on the HuggingFace ASR Leaderboard, 100x faster than real time.
+**产品网站**: [立即访问](https://www.producthunt.com/r/ZHWDSEABPTKUSJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/yoob?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 
-![Nuv1](https://ph-files.imgix.net/launch-image-uploads/6dde705f-2701-472c-8efb-a2c5dceee56c/0071b3fb7126e29d3c248c59e53f8ecb7e856b9a4ff41163d81b08c77ee22958.jpeg?auto=format)
+![Yoob](https://ph-files.imgix.net/2ffc8299-736b-4ace-a975-d4a668e2c97e.png?auto=format)
 
 **关键词**：
-**票数**: 🔺68
+**票数**: 🔺69
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
 
 ---
 
-## [26. ProxyRouter](https://www.producthunt.com/products/proxyrouter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+## [26. Tabbit](https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：Free AI autocomplete for every app on your Mac
+**介绍**：Tabbit shows the next words in grey right at your cursor, in Mail, Notes, Slack, your browser and any other app. Press Tab to take a word. The AI runs on your Mac, so nothing you type leaves it. Free, open source, no account.
+**产品网站**: [立即访问](https://www.producthunt.com/r/AR37EVQFQZ2DTK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+
+![Tabbit](https://ph-files.imgix.net/a74ca72c-74f4-4d1d-bbde-7695fbba086e.png?auto=format)
+
+**关键词**：
+**票数**: 🔺69
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+**评分**：0
+
+---
+
+## [27. Aglit AI](https://www.producthunt.com/products/aglit-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：Control AI agents and desktops with your team
+**介绍**：One agent tries a checkout on a Mac while another runs tests on Windows. Your team can follow both chats in Aglit, compare the checkout screenshot with the test results, and take over either desktop from a phone or browser. Choose who can watch and who can take control.
+**产品网站**: [立即访问](https://www.producthunt.com/r/F5FU2BI5VX6ZBG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/aglit-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+
+![Aglit AI](https://ph-files.imgix.net/101caab7-8dc4-454f-9c0a-1c7d5c8e20ee.png?auto=format)
+
+**关键词**：Agent
+**票数**: 🔺69
+**是否精选**：是
+**发布时间**：2026年12月15日 PM04:01 (北京时间)
+**评分**：0
+
+---
+
+## [28. ProxyRouter](https://www.producthunt.com/products/proxyrouter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 **标语**：Give every Mac app its own proxy with no domain list, no TUN
 **介绍**：Stop switching networks every time you switch tasks. Give work apps, development tools, browsers and AI tools their own routes through your existing proxies. Select an app once to cover every domain it connects to, without maintaining domain or IP lists. Block selected apps when their VPN disconnects, instead of letting them connect directly. No system proxy. No TUN. Supports SOCKS5/HTTP proxies, UDP and QUIC, with live connection monitoring to see which route each app uses.
 **产品网站**: [立即访问](https://www.producthunt.com/r/J4VCWRKGE2LFQL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
@@ -420,61 +452,29 @@
 
 ---
 
-## [27. Yoob](https://www.producthunt.com/products/yoob?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：Siri reimagined: a live avatar that runs your Mac by voice
-**介绍**：You think faster than you type, and you feel more than you say. Astrid gets both. She lives on your Mac with a real face, a voice full of emotion and ears that catch your tone. Talk and she answers out loud. She takes meeting notes, controls your whole Mac by voice, gets things done or just keeps you company. The breakthrough: her brain, voice, ears and face can all run on your Mac, even offline. Her ears rank #1 on the HuggingFace ASR Leaderboard, 100x faster than real time.
-**产品网站**: [立即访问](https://www.producthunt.com/r/ZHWDSEABPTKUSJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/yoob?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+## [29. Nuv1](https://www.producthunt.com/products/nuv1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：A DIY pocket AI companion with a temperament of its own
+**介绍**：Free firmware turning a ~$50 Waveshare ESP32-S3-Touch-AMOLED-1.75C into a pocket companion drawn live on the chip, with a tiny on-device neural net for moods and temperament. Voice notes, clock, weather, chat via free iPhone app. No account. No subscription.
+**产品网站**: [立即访问](https://www.producthunt.com/r/JR2EOYEMU7HBDC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/nuv1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 
-![Yoob](https://ph-files.imgix.net/2ffc8299-736b-4ace-a975-d4a668e2c97e.png?auto=format)
-
-**关键词**：
-**票数**: 🔺67
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-**评分**：0
-
----
-
-## [28. Tabbit](https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：Free AI autocomplete for every app on your Mac
-**介绍**：Tabbit shows the next words in grey right at your cursor, in Mail, Notes, Slack, your browser and any other app. Press Tab to take a word. The AI runs on your Mac, so nothing you type leaves it. Free, open source, no account.
-**产品网站**: [立即访问](https://www.producthunt.com/r/AR37EVQFQZ2DTK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/tabbit-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-
-![Tabbit](https://ph-files.imgix.net/a74ca72c-74f4-4d1d-bbde-7695fbba086e.png?auto=format)
+![Nuv1](https://ph-files.imgix.net/launch-image-uploads/6dde705f-2701-472c-8efb-a2c5dceee56c/0071b3fb7126e29d3c248c59e53f8ecb7e856b9a4ff41163d81b08c77ee22958.jpeg?auto=format)
 
 **关键词**：
-**票数**: 🔺67
+**票数**: 🔺68
 **是否精选**：是
 **发布时间**：2026年12月15日 PM04:01 (北京时间)
 **评分**：0
 
 ---
 
-## [29. Aglit AI](https://www.producthunt.com/products/aglit-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：Control AI agents and desktops with your team
-**介绍**：One agent tries a checkout on a Mac while another runs tests on Windows. Your team can follow both chats in Aglit, compare the checkout screenshot with the test results, and take over either desktop from a phone or browser. Choose who can watch and who can take control.
-**产品网站**: [立即访问](https://www.producthunt.com/r/F5FU2BI5VX6ZBG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/aglit-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+## [30. Duplo](https://www.producthunt.com/products/duplo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**标语**：The financial operating system for African businesses
+**介绍**：Duplo is an all-in-one financial operations platform that helps businesses manage spending, automate payments and gain control of their finances. From expense management and team spend controls to local and international payments, treasury management, and e-invoicing, Duplo brings essential financial operations together in one platform. Connect your financial workflows, simplify operations and make better decisions with Duplo.
+**产品网站**: [立即访问](https://www.producthunt.com/r/72B5RQCAZNRYZE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
+**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/duplo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
 
-![Aglit AI](https://ph-files.imgix.net/101caab7-8dc4-454f-9c0a-1c7d5c8e20ee.png?auto=format)
-
-**关键词**：Agent
-**票数**: 🔺67
-**是否精选**：是
-**发布时间**：2026年12月15日 PM04:01 (北京时间)
-**评分**：0
-
----
-
-## [30. Interarchy](https://www.producthunt.com/products/interarchy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**标语**：The fastest, most modern file transfer app on the Mac
-**介绍**：Interarchy 27 is the fastest, most modern file transfer app on the Mac, rewritten from scratch in Swift and SwiftUI. SFTP, FTP, WebDAV, Amazon S3, Azure, Google Drive, Dropbox, OneDrive and Box, in a window that works like Finder. Seven days free, then $39 once.
-**产品网站**: [立即访问](https://www.producthunt.com/r/5UOR56YIDCUIPM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-**Product Hunt**: [View on Product Hunt](https://www.producthunt.com/products/interarchy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+CreekStone-Search+%28ID%3A+281174%29)
-
-![Interarchy](https://ph-files.imgix.net/564020f6-388a-4987-9588-13224780c046.png?auto=format)
+![Duplo](https://ph-files.imgix.net/2d96d8a1-f942-4f49-9af5-2f76cd491bd4.webp?auto=format)
 
 **关键词**：
 **票数**: 🔺66

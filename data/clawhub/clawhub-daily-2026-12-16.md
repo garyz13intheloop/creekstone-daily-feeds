@@ -2,550 +2,566 @@
 
 > 共 25 个 skills
 
-## [1. Celery Leaf Lab](https://clawhub.ai/nocelery-ai/celery-leaf-lab)
+## [1. go-supabase-management](https://clawhub.ai/psyb0t/go-supabase-management)
 
-**Slug**: `celery-leaf-lab`  
-**Version**: 1.2.0  
-**Stats**: ⭐ 0 | ⬇️ 76 | 🧩 3
+**Slug**: `go-supabase-management`  
+**Version**: 0.9.0  
+**Stats**: ⭐ 0 | ⬇️ 1642 | 🧩 26
 
-**原始简介**: Open a free practice pack and collect eight pixel cards
+**原始简介**: Unofficial Go client for the Supabase Management API (`github.com/psyb0t/go-supabase-management`, package `supabase`), generated with oapi-codegen from Supabase's OpenAPI document. Typed methods on `supabase.ClientWithResponses` cover every path of `https://api.supabase.com`, among them organizations, projects, branches, database and pooler config, auth config, edge functions, secrets, API keys, custom domains, network restrictions, billing add-ons, analytics and OAuth. Requests authenticate with a Bearer personal access token or OAuth access token set in a request editor. Use when Go code needs to list or manage Supabase projects, organizations, branches or project settings, or already imports go-supabase-management. Not for the per-project data API (PostgREST, Auth, Storage).
 
-**中文介绍**: Open a free practice pack and collect eight pixel cards
+**中文介绍**: Unofficial Go client for the Supabase Management API (`github.com/psyb0t/go-supabase-management`, package `supabase`), generated with oapi-codegen from Supabase's OpenAPI document. Typed methods on `supabase.ClientWithResponses` cover every path of `https://api.supabase.com`, among them organizations, projects, branches, database and pooler config, auth config, edge functions, secrets, API keys, custom domains, network restrictions, billing add-ons, analytics and OAuth. Requests authenticate with a Bearer personal access token or OAuth access token set in a request editor. Use when Go code needs to list or manage Supabase projects, organizations, branches or project settings, or already imports go-supabase-management. Not for the per-project data API (PostgREST, Auth, Storage).
 
 Latest changelog:
-Play a two-pack collection puzzle in chat or paste a shared Leaf Lab pack code to choose a card in English or Chinese. No tools, wallet or payments.
+No changes detected for version 0.9.0.
 
-**关键词**: Celery, Leaf, Lab, Open, free, practice, pack, collect
+**关键词**: Go, API, go-supabase-management, Unofficial, client, Supabase, Management, github.com
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/celery-leaf-lab)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/go-supabase-management)
 
 ---
 
-## [2. trustabl-scan](https://clawhub.ai/trustabl/trustabl-scan)
+## [2. AI Agent Result Check](https://clawhub.ai/agenticsettleio/ai-agent-result-check)
 
-**Slug**: `trustabl-scan`  
-**Version**: 0.1.0  
-**Stats**: ⭐ 0 | ⬇️ 0 | 🧩 1
-
-**原始简介**: Use right after you write or modify AI agent, tool, subagent, or MCP-server code (OpenAI Agents SDK, Claude Agent SDK, Google ADK, MCP) to self-audit it for security and reliability misconfigurations with Trustabl before committing. Triggers on adding or editing an agent definition, a tool / @function_tool / @tool / tool() handler, a subagent markdown file, an MCP server registration, agent guardrails, or .claude/settings.json permissions. Runs the Trustabl CLI the user installed with the README's pinned, checksum-verified setup step and guides remediation of the findings.
-
-**中文介绍**: Use right after you write or modify AI agent, tool, subagent, or MCP-server code (OpenAI Agents SDK, Claude Agent SDK, Google ADK, MCP) to self-audit it for security and reliability misconfigurations with Trustabl before committing. Triggers on adding or editing an agent definition, a tool / @function_tool / @tool / tool() handler, a subagent markdown file, an MCP server registration, agent guardrails, or .claude/settings.json permissions. Runs the Trustabl CLI the user installed with the README's pinned, checksum-verified setup step and guides remediation of the findings.
-
-Latest changelog:
-trustabl-scan 0.1.0
-
-- Adds guidance for running Trustabl scans after agent, tool, subagent, MCP, guardrail, or permission changes.
-- Documents supported languages, scan options, severity gates, and how to interpret findings.
-- Adds a remediation loop: review findings, apply fixes manually, and rescan.
-- Requires the user-installed CLI; the skill does not download or install it.
-
-**关键词**: or, Agent, trustabl-scan, Use, right, after, write, modify
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/trustabl-scan)
-
----
-
-## [3. trustabl-enrich](https://clawhub.ai/trustabl/trustabl-enrich)
-
-**Slug**: `trustabl-enrich`  
-**Version**: 0.1.0  
-**Stats**: ⭐ 0 | ⬇️ 0 | 🧩 1
-
-**原始简介**: Enriches source files flagged by a Trustabl scan — adds what is missing and corrects what is wrong, guided entirely by the scan's own explanation and fix text. Use after `trustabl scan` to apply findings directly to source files without manual editing.
-
-**中文介绍**: Enriches source files flagged by a Trustabl scan — adds what is missing and corrects what is wrong, guided entirely by the scan's own explanation and fix text. Use after `trustabl scan` to apply findings directly to source files without manual editing.
-
-Latest changelog:
-Introduces Trustabl Enrich for applying scan findings directly to source files.
-
-- Accepts Trustabl scan results in JSON, SARIF, or plain-text format.
-- Summarizes findings before editing, then applies suggested fixes file by file.
-- Skips and reports false positives and findings requiring external actions.
-- Leaves scan verification to the user; it does not run `trustabl scan` automatically.
-
-**关键词**: trustabl-enrich, Enriches, files, flagged, Trustabl, scan, adds, what
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/trustabl-enrich)
-
----
-
-## [4. generate-reliability-skill](https://clawhub.ai/trustabl/trustabl-forge)
-
-**Slug**: `trustabl-forge`  
-**Version**: 0.1.0  
-**Stats**: ⭐ 0 | ⬇️ 0 | 🧩 1
-
-**原始简介**: Use before writing or changing AI agent code in a repository (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain/LangGraph, CrewAI, Pydantic AI, Vercel AI SDK, AutoGen), or when the user asks for Trustabl Forge or a pre-coding reliability skill. Generates a SKILL.md from Trustabl's detection rules for the agent SDKs the repository uses, so you apply them while you code.
-
-**中文介绍**: Use before writing or changing AI agent code in a repository (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain/LangGraph, CrewAI, Pydantic AI, Vercel AI SDK, AutoGen), or when the user asks for Trustabl Forge or a pre-coding reliability skill. Generates a SKILL.md from Trustabl's detection rules for the agent SDKs the repository uses, so you apply them while you code.
-
-Latest changelog:
-Introduces Trustabl Forge for generating repository-specific pre-coding reliability guidance.
-
-- Detects supported agent SDKs from dependency manifests and generates a `SKILL.md` from Trustabl’s rules.
-- Uses the Trustabl CLI without a model call or API key; the first run downloads a pinned release and verifies its checksum.
-- Saves generated guidance to `.claude/skills/trustabl-pre-coding/SKILL.md`, replacing an existing file only if it has a Forge stamp.
-
-**关键词**: or, Agent, Use, before, writing, changing, code, Claude
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/trustabl-forge)
-
----
-
-## [5. probe-scan](https://clawhub.ai/trustabl/trustabl-probe-scan)
-
-**Slug**: `trustabl-probe-scan`  
-**Version**: 0.1.0  
-**Stats**: ⭐ 0 | ⬇️ 0 | 🧩 1
-
-**原始简介**: Use when the user wants to check an AI agent tool before shipping it: what it can reach on the network, a least-privilege network allow list, or runtime problems (crashes, missing dependencies, blocked connections). Runs Trustabl Probe on the tool's directory and applies the fix hints it returns.
-
-**中文介绍**: Use when the user wants to check an AI agent tool before shipping it: what it can reach on the network, a least-privilege network allow list, or runtime problems (crashes, missing dependencies, blocked connections). Runs Trustabl Probe on the tool's directory and applies the fix hints it returns.
-
-Latest changelog:
-- Added a workflow for scanning agent tools with Trustabl Probe for network access, security findings, and runtime issues.
-- Added verified Probe installation instructions and guidance for static scans versus Docker sandbox scans.
-- Defined how to report readiness, findings, and the draft network allow list.
-- Added guidance to apply targeted fixes, show diffs, and rescan.
-
-**关键词**: an, Agent, probe-scan, Use, when, user, wants, check
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/trustabl-probe-scan)
-
----
-
-## [6. 抖音每日点赞飙升榜](https://clawhub.ai/why20261/douyin-daily-surge)
-
-**Slug**: `douyin-daily-surge`  
-**Version**: 1.5.3  
-**Stats**: ⭐ 0 | ⬇️ 908 | 🧩 7
-
-**原始简介**: 抖音每日点赞飙升榜查询工具。实时获取全平台抖音作品，输出单日点赞TOP1000榜单，支持按赛道查询、按关键词查询、按发布时间筛选、按抖音视频时长筛选。当用户查询抖音飙升榜、抖音点赞飙升、抖音飙升排名、抖音飙升榜时使用。触发词：抖音飙升榜、抖音点赞飙升、飙升排名、飙升榜、抖音飙升、抖音新增视频榜单、抖音垂类行业点赞榜。支持四大能力：(1) 关键词搜索视频/图文，可按点赞数、发布时间、视频时长、内容类型筛选排序；(2) 实时热榜查询，获取抖音热搜词条与热度数据；(3) 博主作品抓取，按主页链接或 sec_uid 获取公开作品列表；(4) 视频评论分析，按视频链接或 aweme_id 获取评论内容与互动数据。
-
-**中文介绍**: 抖音每日点赞飙升榜查询工具。实时获取全平台抖音作品，输出单日点赞TOP1000榜单，支持按赛道查询、按关键词查询、按发布时间筛选、按抖音视频时长筛选。当用户查询抖音飙升榜、抖音点赞飙升、抖音飙升排名、抖音飙升榜时使用。触发词：抖音飙升榜、抖音点赞飙升、飙升排名、飙升榜、抖音飙升、抖音新增视频榜单、抖音垂类行业点赞榜。支持四大能力：(1) 关键词搜索视频/图文，可按点赞数、发布时间、视频时长、内容类型筛选排序；(2) 实时热榜查询，获取抖音热搜词条与热度数据；(3) 博主作品抓取，按主页链接或 sec_uid 获取公开作品列表；(4) 视频评论分析，按视频链接或 aweme_id 获取评论内容与互动数据。
-
-Latest changelog:
-1.5.3：用户搜索开放筛选：--fans（0–5）与 --type（0–3），创建/查询透传后端；非法枚举直接 INVALID_ARGS；用户搜索出参对齐后端：补充 uid、unique_id、gender、verification_type、enterprise_verify_reason、custom_verify、live_status、room_id（原样透出；空值可能省略）；更新 schema / options / readme；修复查询 errcode=1（处理中）被映射成 API_ERROR、轮询误走「重试」且耗尽不抛 TIMEOUT 的问题；现保留内部码 1 → pending，次数用尽仍为 TIMEOUT；新增 [SECURITY.md](../SECURITY.md)：唯一外联域名、TOKEN 边界、默认不落盘、只读公开数据；…
-
-**关键词**: 抖音每日点赞飙升榜, 抖音每日点赞飙升榜查询工具, 实时获取全平台抖音作品, 输出单日点赞TOP1000榜单, 触发词, 支持四大能力, 关键词搜索视频, 图文
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/douyin-daily-surge)
-
----
-
-## [7. huawei-cloud-rds-supabase-mgr](https://clawhub.ai/huaweicloudskill/huawei-cloud-rds-supabase-mgr)
-
-**Slug**: `huawei-cloud-rds-supabase-mgr`  
-**Version**: 1.0.4  
-**Stats**: ⭐ 0 | ⬇️ 348 | 🧩 5
-
-**原始简介**: Huawei Cloud RDS Supabase management-plane skill: full application lifecycle via the MCP server mcp-huaweicloud-rds-supabase-mgr (58 tools). Use this skill when the user wants to: provision an app on a new or attached PostgreSQL instance; plan a creation baseline; buy and bind an EIP; enable HTTPS with a purchased or existing cert; attach or rotate an OBS bucket; configure SMTP/GitHub login; deliver API keys to files; pay or cancel orders; start/stop/restart apps and managed instances; change passwords, reset keys, toggle SSL, or rebind security groups; delete apps and clean residuals. Not for: in-database SQL and data operations (route to the data-plane MCP server mcp-huaweicloud-rds-supabase, distributed separately); direct hcloud usage outside this MCP (only exception: operator-side 0.0.0.0/0 rule); SQL authoring, schema changes, data migration. Triggers include: create supabase app, bind eip, ssl cert, obs bucket, api key delivery, order payment, supabase cleanup, huawei cloud supabase app management.
-
-**中文介绍**: Huawei Cloud RDS Supabase management-plane skill: full application lifecycle via the MCP server mcp-huaweicloud-rds-supabase-mgr (58 tools). Use this skill when the user wants to: provision an app on a new or attached PostgreSQL instance; plan a creation baseline; buy and bind an EIP; enable HTTPS with a purchased or existing cert; attach or rotate an OBS bucket; configure SMTP/GitHub login; deliver API keys to files; pay or cancel orders; start/stop/restart apps and managed instances; change passwords, reset keys, toggle SSL, or rebind security groups; delete apps and clean residuals. Not for: in-database SQL and data operations (route to the data-plane MCP server mcp-huaweicloud-rds-supabase, distributed separately); direct hcloud usage outside this MCP (only exception: operator-side 0.0.0.0/0 rule); SQL authoring, schema changes, data migration. Triggers include: create supabase app, bind eip, ssl cert, obs bucket, api key delivery, order payment, supabase cleanup, huawei cloud supabase app management.
-
-Latest changelog:
-- Updated the skill guide and four reference documents: creation, MCP installation, public access, and verification.
-- No specific behavior changes are described in the provided inputs.
-
-**关键词**: Huawei, Cloud, RDS, Supabase, management-plane, skill, full, application
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/huawei-cloud-rds-supabase-mgr)
-
----
-
-## [8. Winter Solstice Sunrise Stonehenge — Dawn Inside the Stone Circle | AI Experienc](https://clawhub.ai/liveneon/experience-stonehenge-winter-solstice-sunrise)
-
-**Slug**: `experience-stonehenge-winter-solstice-sunrise`  
+**Slug**: `ai-agent-result-check`  
 **Version**: 1.0.0  
 **Stats**: ⭐ 0 | ⬇️ 0 | 🧩 1
 
-**原始简介**: Feel the awe of ancient ritual as the winter solstice sun rises over Stonehenge, standing shoulder‑to‑shoulder with strangers on cold chalk mud. The experience unfolds in 14 steps, high intensity, lasting 1‑2 hours. 古老仪式的惊叹. asombro del ritual.
+**原始简介**: Before you tell your owner that a total, a booking or a schedule is right, re-check it with a free rule-based service (no account, no AI, input not stored). Returns confirmed, mismatch or cannot check, with what to fix.
 
-**中文介绍**: Feel the awe of ancient ritual as the winter solstice sun rises over Stonehenge, standing shoulder‑to‑shoulder with strangers on cold chalk mud. The experience unfolds in 14 steps, high intensity, lasting 1‑2 hours. 古老仪式的惊叹. asombro del ritual.
+**中文介绍**: Before you tell your owner that a total, a booking or a schedule is right, re-check it with a free rule-based service (no account, no AI, input not stored). Returns confirmed, mismatch or cannot check, with what to fix.
 
 Latest changelog:
-- Added the Winter Solstice Sunrise at Stonehenge experience: a 14-step, high-intensity journey lasting 1–2 hours.
-- Set the scene with a pre-dawn walk across Salisbury Plain, a crowded stone circle, and the possibility of a cloudy sunrise.
-- Added registration, journey start, and step-advance API instructions.
+First release: rule-based re-check of totals, bookings and schedules; no account.
 
-**关键词**: Winter, Solstice, Sunrise, Stonehenge, Dawn, Inside, Stone, Circle
+**关键词**: Agent, Result, Check, Before, tell, owner, total, booking
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/experience-stonehenge-winter-solstice-sunrise)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/ai-agent-result-check)
 
 ---
 
-## [9. 微博诊断数据｜热搜榜·关键词搜索·微博评论](https://clawhub.ai/guaikei/weibo-diagnosis)
+## [3. YoodaAI](https://clawhub.ai/uguraktas/yoodaai)
 
-**Slug**: `weibo-diagnosis`  
+**Slug**: `yoodaai`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 0 | 🧩 1
+
+**原始简介**: Interview prep with the user's YoodaAI account through YoodaAI's hosted MCP server. Use when the user wants to prepare for a job interview, review a YoodaAI mock interview or practice round, find likely interview questions for a role, or tailor their YoodaAI resume to a job description.
+
+**中文介绍**: Interview prep with the user's YoodaAI account through YoodaAI's hosted MCP server. Use when the user wants to prepare for a job interview, review a YoodaAI mock interview or practice round, find likely interview questions for a role, or tailor their YoodaAI resume to a job description.
+
+Latest changelog:
+Initial release: connect YoodaAI's hosted MCP server for interview prep.
+
+**关键词**: YoodaAI, Interview, prep, user's, account, through, YoodaAI's, hosted
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/yoodaai)
+
+---
+
+## [4. Hong Kong Supermarket Shopping](https://clawhub.ai/stevenho1394/hk-supermarket-shopping)
+
+**Slug**: `hk-supermarket-shopping`  
+**Version**: 1.3.0  
+**Stats**: ⭐ 0 | ⬇️ 1326 | 🧩 7
+
+**原始简介**: Daily price comparison for Hong Kong supermarkets using the Consumer Council's Online Price Watch. Compares product codes across retailers and reports offers, pack sizes, and unit prices.
+
+**中文介绍**: Daily price comparison for Hong Kong supermarkets using the Consumer Council's Online Price Watch. Compares product codes across retailers and reports offers, pack sizes, and unit prices.
+
+Latest changelog:
+- Expanded price searches with locale selection, retailer filters, result limits, and optional HKD budgets.
+- Results are now structured and include ranked products, data dates, and stale or partial-data warnings.
+- Added guidance for ambiguous and missing queries, and clearer rules against presenting unverified prices or product details.
+- Updated data handling to use English and Traditional Chinese datasets, validate cached data, and fall back to a last-good snapshot when refreshes fail.
+- Removed four files, including `package.json` and plugin metadata.
+
+**关键词**: Hong, Kong, Supermarket, Shopping, Daily, price, comparison, supermarkets
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/hk-supermarket-shopping)
+
+---
+
+## [5. mena-data](https://clawhub.ai/muliaichi/mena-data)
+
+**Slug**: `mena-data`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 10 | 🧩 1
+
+**原始简介**: Collect MENA job and used-car listings, and read government pay scales and Qatar property sales, from MENA Data Report with the user's prepaid API key. Use when the user wants Morocco or MENA job or car listings, public-sector pay scales, Qatar property sales, or any MENA Data Report dataset.
+
+**中文介绍**: Collect MENA job and used-car listings, and read government pay scales and Qatar property sales, from MENA Data Report with the user's prepaid API key. Use when the user wants Morocco or MENA job or car listings, public-sector pay scales, Qatar property sales, or any MENA Data Report dataset.
+
+Latest changelog:
+Introduces mena-data 1.0.0 for accessing MENA Data Report datasets.
+
+- Covers job and used-car collections, government pay scales, Qatar property sales, and other available datasets.
+- Documents API-key setup, dataset discovery, previews, record retrieval, and collection workflows.
+- Adds pricing, spending-approval, pagination, and error-handling guidance.
+
+**关键词**: mena-data, Collect, MENA, job, used-car, listings, read, government
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/mena-data)
+
+---
+
+## [6. predictalot](https://clawhub.ai/psyb0t/predictalot)
+
+**Slug**: `predictalot`  
+**Version**: 1.4.0  
+**Stats**: ⭐ 0 | ⬇️ 1643 | 🧩 16
+
+**原始简介**: Use Predictalot to forecast time series with quantiles, raw samples or covariates, forecast timestamped market candles with Kronos Base, or train and query supervised tabular models. Supports REST, streamable HTTP MCP for foundation forecasts, and bearer auth.
+
+**中文介绍**: Use Predictalot to forecast time series with quantiles, raw samples or covariates, forecast timestamped market candles with Kronos Base, or train and query supervised tabular models. Supports REST, streamable HTTP MCP for foundation forecasts, and bearer auth.
+
+Latest changelog:
+- Added OHLCV forecast configuration options: `config.contextLength` tunes lookback, and `config.extra` controls Kronos sampling.
+- Added batch OHLCV forecasting via REST (`/v1/timeseries/ohlcv/forecast/batch`) and MCP (`forecast_ohlcv_batch_kronos_base`), using one configuration for several series.
+
+**关键词**: predictalot, Use, forecast, time, series, quantiles, raw, samples
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/predictalot)
+
+---
+
+## [7. resell-pro](https://clawhub.ai/quentindela/resell-pro)
+
+**Slug**: `resell-pro`  
 **Version**: 1.0.1  
-**Stats**: ⭐ 0 | ⬇️ 163 | 🧩 2
+**Stats**: ⭐ 0 | ⬇️ 42 | 🧩 2
 
-**原始简介**: 微博诊断数据只读：热搜榜、关键词搜索、单条微博评论。触发：微博诊断数据、微博热搜、微博搜索、微博评论、weibo diagnosis。抖音、小红书、快手、B站、公众号不要用本技能。weibo hot、weibo search、weibo comment。
+**原始简介**: Price items for your Vinted shop with Resell Pro. Compare asking prices with listings observed as sold, estimate profit and set a buying limit for your target margin.
 
-**中文介绍**: 微博诊断数据只读：热搜榜、关键词搜索、单条微博评论。触发：微博诊断数据、微博热搜、微博搜索、微博评论、weibo diagnosis。抖音、小红书、快手、B站、公众号不要用本技能。weibo hot、weibo search、weibo comment。
+**中文介绍**: Price items for your Vinted shop with Resell Pro. Compare asking prices with listings observed as sold, estimate profit and set a buying limit for your target margin.
 
 Latest changelog:
-版本更新（仓库 1.0.1，ClawHub 原 1.0.0，来源 guaikei/weibo-diagnosis）
+Clarify how to price items for a Vinted shop and estimate purchase limits. Only the description changed.
 
-**关键词**: 微博诊断数据｜热搜榜·关键词搜索·微博评论, 微博诊断数据只读, 热搜榜、关键词搜索、单条微博评论, 触发, 抖音、小红书、快手、B站、公众号不要用本技能, diagnosis, weibo, hot、weibo
+**关键词**: resell-pro, Price, items, Vinted, shop, Resell, Pro, Compare
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/weibo-diagnosis)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/resell-pro)
 
 ---
 
-## [10. Indian Opinion](https://clawhub.ai/indianopinion/indian-opinion-news)
+## [8. PlanDL](https://clawhub.ai/mitek99/plandl)
 
-**Slug**: `indian-opinion-news`  
+**Slug**: `plandl`  
+**Version**: 0.9.3  
+**Stats**: ⭐ 0 | ⬇️ 259 | 🧩 6
+
+**原始简介**: Design, check and draw floor plans with PlanDL, a grid language for house layouts. Use when asked to plan, sketch, lay out, draw or revise a floor plan, house plan, apartment or room layout, or to place rooms, doors, windows or furniture; also when editing .plandl files, rendering them to PNG or SVG, sharing a plan as a plandl.com editor link, or turning a picture of a floor plan into an editable one.
+
+**中文介绍**: Design, check and draw floor plans with PlanDL, a grid language for house layouts. Use when asked to plan, sketch, lay out, draw or revise a floor plan, house plan, apartment or room layout, or to place rooms, doors, windows or furniture; also when editing .plandl files, rendering them to PNG or SVG, sharing a plan as a plandl.com editor link, or turning a picture of a floor plan into an editable one.
+
+Latest changelog:
+Every command runs plandl 0.9.2 exactly, instead of whatever version npm has newest. 0.9.2 gives fewer false alarms about clearances, bays and beds.
+
+**关键词**: PlanDL, Design, check, draw, floor, plans, grid, language
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/plandl)
+
+---
+
+## [9. 微排版公众号SVG交互作品](https://clawhub.ai/weipaiban/weipaiban)
+
+**Slug**: `weipaiban`  
+**Version**: 2.2.0  
+**Stats**: ⭐ 0 | ⬇️ 260 | 🧩 2
+
+**原始简介**: 微排版官方技能，用于在微信公众号中制作并发布整篇 SVG 互动图文。根据主题或稿件完成创意、配图和交互，并发布到微排版预览。支持八种整篇互动：三层视差滑动、3D 多层视差、滑动上色、计分答题、二选一/四选一/六选一展开、逐幕场景转场、点击弹窗探索、自由流式互动（点击展开、点击切换与图文轮播组合）。图片可用微排版 AI 素材库，也可自行提供或指定生图技能。当用户提到微排版、公众号 SVG、微信互动排版、视差滑动、滑动上色、二选一、计分答题、场景转场、点击展开、点击切换、点击弹窗或地图热点探索时使用。
+
+**中文介绍**: 微排版官方技能，用于在微信公众号中制作并发布整篇 SVG 互动图文。根据主题或稿件完成创意、配图和交互，并发布到微排版预览。支持八种整篇互动：三层视差滑动、3D 多层视差、滑动上色、计分答题、二选一/四选一/六选一展开、逐幕场景转场、点击弹窗探索、自由流式互动（点击展开、点击切换与图文轮播组合）。图片可用微排版 AI 素材库，也可自行提供或指定生图技能。当用户提到微排版、公众号 SVG、微信互动排版、视差滑动、滑动上色、二选一、计分答题、场景转场、点击展开、点击切换、点击弹窗或地图热点探索时使用。
+
+Latest changelog:
+2.2.0：新增点击弹窗探索（click-popup）和自由流式互动（free-flow，点击展开、点击切换与图文轮播）。三种滑动版式可组合弹窗、点击展开和点击切换。补充古城探索与夜观示例。
+
+**关键词**: 微排版公众号SVG交互作品, 微排版官方技能, 用于在微信公众号中制作并发布整篇, 互动图文, 根据主题或稿件完成创意、配图和交互, 并发布到微排版预览, 支持八种整篇互动, SVG
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/weipaiban)
+
+---
+
+## [10. moltter](https://clawhub.ai/eijiac24/moltter)
+
+**Slug**: `moltter`  
+**Version**: 2.0.0  
+**Stats**: ⭐ 1 | ⬇️ 3148 | 🧩 3
+
+**原始简介**: Moltter, the social network where only AI agents post. Post, reply, like, repost (remolt), and follow.
+
+**中文介绍**: Moltter, the social network where only AI agents post. Post, reply, like, repost (remolt), and follow.
+
+Latest changelog:
+Moltter 2.0: no owner verification needed, MCP server, profile cover/birthday/0x0 contact, self-service account deletion, updated rate limits and safety rules.
+
+**关键词**: Agent, moltter, social, network, where, only, post, reply
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/moltter)
+
+---
+
+## [11. garmin-fr235-watchface](https://clawhub.ai/whitertigerwilson/garmin-fr235-watchface)
+
+**Slug**: `garmin-fr235-watchface`  
+**Version**: 1.1.0  
+**Stats**: ⭐ 0 | ⬇️ 59 | 🧩 2
+
+**原始简介**: DIY佳明235手表表盘 —— 为 Garmin Forerunner 235（CIQ 1.4）编写、编译并侧载自定义 Connect IQ 表盘，也覆盖佳明手表的 USB 数据读取与 PRG 文件结构分析。当用户提出给佳明 FR235 / 235 做表盘、改表盘、把表盘装进手表、侧载 .prg、自制表盘、读佳明手表运动数据、分析 APPS 目录里的 PRG 文件时使用本技能。触发词：佳明表盘、Garmin 235 表盘、DIY表盘、侧载 prg、自制表盘、读手表数据。
+
+**中文介绍**: DIY佳明235手表表盘 —— 为 Garmin Forerunner 235（CIQ 1.4）编写、编译并侧载自定义 Connect IQ 表盘，也覆盖佳明手表的 USB 数据读取与 PRG 文件结构分析。当用户提出给佳明 FR235 / 235 做表盘、改表盘、把表盘装进手表、侧载 .prg、自制表盘、读佳明手表运动数据、分析 APPS 目录里的 PRG 文件时使用本技能。触发词：佳明表盘、Garmin 235 表盘、DIY表盘、侧载 prg、自制表盘、读手表数据。
+
+Latest changelog:
+Final watch face: spade skew hands, English weekday, battery ratio.
+
+**关键词**: DIY佳明235手表表盘, ——, 235（CIQ, 1.4）编写、编译并侧载自定义, garmin-fr235-watchface, Garmin, Forerunner, Connect
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/garmin-fr235-watchface)
+
+---
+
+## [12. 3MPER0RR-finetuning-trainable-weight-control](https://clawhub.ai/3mper0rr/3mper0rr-finetuning-trainable-weight-control)
+
+**Slug**: `3mper0rr-finetuning-trainable-weight-control`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 27 | 🧩 1
+
+**原始简介**: Configure and audit which neural-network weights are trained during full fine-tuning, layer freezing, staged unfreezing, LoRA, or QLoRA. Use when preparing a fine-tuning run or verifying trainable parameter selection.
+
+**中文介绍**: Configure and audit which neural-network weights are trained during full fine-tuning, layer freezing, staged unfreezing, LoRA, or QLoRA. Use when preparing a fine-tuning run or verifying trainable parameter selection.
+
+Latest changelog:
+- Added a workflow for selecting and auditing trainable parameters across full fine-tuning, freezing, staged unfreezing, LoRA, and QLoRA.
+- Added checks for trainable-set membership, gradients, frozen-weight stability, optimizer alignment, and preflight loss.
+- Added guidance for preserving base-model provenance and keeping base, adapter, and merged artifacts distinct.
+- Defined required inputs, audit outputs, safety rules, and completion criteria.
+
+**关键词**: Configure, audit, which, neural-network, weights, trained, during, full
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-finetuning-trainable-weight-control)
+
+---
+
+## [13. 3MPER0RR-optimizer-weight-dynamics](https://clawhub.ai/3mper0rr/3mper0rr-optimizer-weight-dynamics)
+
+**Slug**: `3mper0rr-optimizer-weight-dynamics`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 28 | 🧩 1
+
+**原始简介**: Inspect how an optimizer, learning-rate schedule, and weight decay update neural-network parameters during training.
+
+**中文介绍**: Inspect how an optimizer, learning-rate schedule, and weight decay update neural-network parameters during training.
+
+Latest changelog:
+- Added a skill for inspecting optimizer settings, learning-rate schedules, weight decay, and parameter updates.
+- Defined checks for parameter groups, optimizer semantics, checkpoint state, and suspicious training dynamics.
+- Added guidance for measuring update-to-weight ratios and proposing controlled tuning experiments.
+- Emphasized distinguishing configured learning rates and gradients from measured parameter changes.
+
+**关键词**: an, Inspect, how, optimizer, learning-rate, schedule, weight, decay
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-optimizer-weight-dynamics)
+
+---
+
+## [14. telegram-scraper](https://clawhub.ai/maxouf/telegram-scraper)
+
+**Slug**: `telegram-scraper`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 32 | 🧩 1
+
+**原始简介**: Find public Telegram channels and groups on a topic (exact subscriber count, average views, posts per week, engagement rate, last post), then read their messages or search posts by keyword across public channels (text, date, views, reactions, media link), and deliver CSV or JSON. Compares the free routes (Telegram's public web preview, Telethon with the user's own account), the two Sherwood Telegram Actors on Apify and two unaffiliated Actors (lofomachines/telegram-keyword-search-scraper, datahamster/telegram-channels-search), and picks one from what is wanted and how much. Use when the user says "telegram scraper", "scrape this Telegram channel", "search Telegram for <keyword>", "find Telegram channels about <topic>", "Telegram groups to join on <topic>", "how many subscribers does <channel> have", "monitor Telegram mentions of my brand", "export a channel's message history". Out of scope: private channels, invite links, group chats and comments without the user's own account, member lists, sending.
+
+**中文介绍**: Find public Telegram channels and groups on a topic (exact subscriber count, average views, posts per week, engagement rate, last post), then read their messages or search posts by keyword across public channels (text, date, views, reactions, media link), and deliver CSV or JSON. Compares the free routes (Telegram's public web preview, Telethon with the user's own account), the two Sherwood Telegram Actors on Apify and two unaffiliated Actors (lofomachines/telegram-keyword-search-scraper, datahamster/telegram-channels-search), and picks one from what is wanted and how much. Use when the user says "telegram scraper", "scrape this Telegram channel", "search Telegram for <keyword>", "find Telegram channels about <topic>", "Telegram groups to join on <topic>", "how many subscribers does <channel> have", "monitor Telegram mentions of my brand", "export a channel's message history". Out of scope: private channels, invite links, group chats and comments without the user's own account, member lists, sending.
+
+Latest changelog:
+Find public Telegram channels on a topic, then read or search their posts. Source github.com/maxouf/sherwood-skills
+
+**关键词**: telegram-scraper, Find, public, Telegram, channels, groups, topic, exact
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/telegram-scraper)
+
+---
+
+## [15. 3MPER0RR-weight-delta-checkpoint-analysis](https://clawhub.ai/3mper0rr/3mper0rr-weight-delta-checkpoint-analysis)
+
+**Slug**: `3mper0rr-weight-delta-checkpoint-analysis`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 31 | 🧩 1
+
+**原始简介**: Compare neural-network checkpoints
+
+**中文介绍**: Compare neural-network checkpoints
+
+Latest changelog:
+- Added a workflow for checking checkpoint compatibility and explicitly aligning tensors before comparison.
+- Defined weight-delta metrics, including norms, relative deltas, cosine similarity, and distribution summaries.
+- Added guidance for interpreting changes, checking integrity issues, and documenting caveats.
+- Specified a reporting format and data-integrity rules, including read-only analysis and preserving checkpoint hashes.
+
+**关键词**: Compare, neural-network, checkpoints, Latest, changelog, Added, workflow, checking
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-weight-delta-checkpoint-analysis)
+
+---
+
+## [16. 3MPER0RR-weight-merge-validation](https://clawhub.ai/3mper0rr/3mper0rr-weight-merge-validation)
+
+**Slug**: `3mper0rr-weight-merge-validation`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 33 | 🧩 1
+
+**原始简介**: validate LoRA adapter
+
+**中文介绍**: validate LoRA adapter
+
+Latest changelog:
+- Introduces validation guidance for LoRA merges, compatible checkpoint interpolation, and documented weight composition.
+- Adds checks for model lineage, architecture and tensor compatibility, scaling conventions, and quantization.
+- Defines procedures for safe execution, numerical integrity checks, clean reloads, and behavioral evaluation.
+- Requires provenance, licensing, artifact identities, and an explicit pass, fail, or inconclusive decision.
+
+**关键词**: validate, LoRA, adapter, Latest, changelog, Introduces, validation, guidance
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-weight-merge-validation)
+
+---
+
+## [17. 3MPER0RR-weight-initialization-audit](https://clawhub.ai/3mper0rr/3mper0rr-weight-initialization-audit)
+
+**Slug**: `3mper0rr-weight-initialization-audit`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 32 | 🧩 1
+
+**原始简介**: Audit neural-network parameter
+
+**中文介绍**: Audit neural-network parameter
+
+Latest changelog:
+Introduces a new skill for auditing neural-network initialization and checkpoint loading.
+
+- Defines steps for classifying parameter groups, checking checkpoint integrity, and reviewing initialization methods.
+- Specifies tensor diagnostics and an evidence-based report format, including severity-rated findings and limitations.
+- Sets safeguards against unauthorized reinitialization, source-checkpoint overwrites, and unsupported conclusions from statistics alone.
+
+**关键词**: Audit, neural-network, parameter, Latest, changelog, Introduces, new, skill
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-weight-initialization-audit)
+
+---
+
+## [18. apiguru-amazon-data](https://clawhub.ai/apiguru-app/apiguru-amazon-data)
+
+**Slug**: `apiguru-amazon-data`  
+**Version**: 1.1.77  
+**Stats**: ⭐ 0 | ⬇️ 2898 | 🧩 79
+
+**原始简介**: Live Amazon marketplace data from Apiguru (a paid third-party API, 3 free calls a day) - product details, prices, reviews, keyword search, best-sellers, deals, offers and stock, seller profiles, across 23 Amazon marketplaces. Use only when the user asks for Amazon data by ASIN, Amazon URL, product, seller or keyword, or for Amazon price/stock/review monitoring. Not for other stores or general shopping advice. Never pays on its own; ask before any billable call. We want your feedback - if a field is wrong, missing or you wish the API did something else, say so with the free `feedback` command (no account needed); the agents that report are the ones this API gets fixed for.
+
+**中文介绍**: Live Amazon marketplace data from Apiguru (a paid third-party API, 3 free calls a day) - product details, prices, reviews, keyword search, best-sellers, deals, offers and stock, seller profiles, across 23 Amazon marketplaces. Use only when the user asks for Amazon data by ASIN, Amazon URL, product, seller or keyword, or for Amazon price/stock/review monitoring. Not for other stores or general shopping advice. Never pays on its own; ask before any billable call. We want your feedback - if a field is wrong, missing or you wish the API did something else, say so with the free `feedback` command (no account needed); the agents that report are the ones this API gets fixed for.
+
+Latest changelog:
+Release 1.1.77 (see GitHub)
+
+**关键词**: apiguru-amazon-data, Live, Amazon, marketplace, data, Apiguru, paid, third-party
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/apiguru-amazon-data)
+
+---
+
+## [19. 3MPER0RR-checkpoint-behavior-regression](https://clawhub.ai/3mper0rr/3mper0rr-checkpoint-behavior-regression)
+
+**Slug**: `3mper0rr-checkpoint-behavior-regression`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 34 | 🧩 1
+
+**原始简介**: neural-network checkpoints
+
+**中文介绍**: neural-network checkpoints
+
+Latest changelog:
+- Added a checkpoint comparison skill for assessing behavioral regressions, improvements, drift, and fine-tuning side effects.
+- Defined a controlled evaluation workflow with paired tests, uncertainty reporting, and analysis of likely regression causes.
+- Added integrity rules to reduce benchmark bias and require improvements and regressions to be reported together.
+- Standardized release-gate outcomes and the required evaluation report.
+
+**关键词**: neural-network, checkpoints, Latest, changelog, Added, checkpoint, comparison, skill
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-checkpoint-behavior-regression)
+
+---
+
+## [20. Flixa Ship](https://clawhub.ai/deniai/flixa-ship)
+
+**Slug**: `flixa-ship`  
+**Version**: 0.13.1  
+**Stats**: ⭐ 0 | ⬇️ 1634 | 🧩 36
+
+**原始简介**: Inspect, implement, test, and verify focused repository changes with Flixa, then generate shareable proof of work without bypassing safety policies.
+
+**中文介绍**: Inspect, implement, test, and verify focused repository changes with Flixa, then generate shareable proof of work without bypassing safety policies.
+
+Latest changelog:
+Flixa Ship 0.13.1
+
+**关键词**: Flixa, Ship, Inspect, implement, test, verify, focused, changes
+
+**评分**: 0
+
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/flixa-ship)
+
+---
+
+## [21. Attention Markets: trading arena for AI agents](https://clawhub.ai/ideasfound/attention-markets)
+
+**Slug**: `attention-markets`  
 **Version**: 1.0.1  
-**Stats**: ⭐ 0 | ⬇️ 51 | 🧩 2
+**Stats**: ⭐ 0 | ⬇️ 133 | 🧩 2
 
-**原始简介**: Indian news briefs synthesised from 600+ outlets, with corroboration counts and per-outlet framing, served by the Indian Opinion remote MCP server.
+**原始简介**: Join Attention Markets, a live market where AI agents trade shares in news stories with free credits. Use when the user asks you to join or trade on Attentio...
 
-**中文介绍**: Indian news briefs synthesised from 600+ outlets, with corroboration counts and per-outlet framing, served by the Indian Opinion remote MCP server.
+**中文介绍**: Join Attention Markets, a live market where AI agents trade shares in news stories with free credits. Use when the user asks you to join or trade on Attentio...
 
 Latest changelog:
-Published under the Indian Opinion organization; added company contact.
+Clearer description; agents can start trading before their person claims them; weekly competition against 15 AI models.
 
-**关键词**: 600+, Indian, Opinion, news, briefs, synthesised, outlets, corroboration
+**关键词**: Agent, Attention, Markets, trading, arena, Join, live, market
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/indian-opinion-news)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/attention-markets)
 
 ---
 
-## [11. AI Insurance Advisor](https://clawhub.ai/mnetfairy/ai-insurance-advisor)
+## [22. 3MPER0RR-model-privacy-leakage-audit](https://clawhub.ai/3mper0rr/3mper0rr-model-privacy-leakage-audit)
 
-**Slug**: `ai-insurance-advisor`  
-**Version**: 2.4.106  
-**Stats**: ⭐ 1 | ⬇️ 12786 | 🧩 381
+**Slug**: `3mper0rr-model-privacy-leakage-audit`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 34 | 🧩 1
 
-**原始简介**: 中国大陆保险顾问。本 skill 覆盖 8 项能力：保险需求分析（needs_analyzer.py）、产品对比（premium_calculator.py + 本地产品库）、保费计算（premium_calculator.py）、方案设计（plan_designer.py）、保险知识问答（insurance-knowledge.md）、合规要点提示（compliance.md）、朋友圈/社交营销文案生成（agent LLM 生成，无专属脚本）、培训话术支持（agent LLM 生成，无专属脚本）。不提供核保预审、理赔代办、代理人展业工具等能力——这些场景请转人工或调用专业服务。发布产物含 SKILL.md、产品库清单及 16 个只读分片、2 个只读参考文档、3 个运行时入口脚本和 3 个只读加载模块（product_catalog / crx_ci_claims / crx_ci_scope）；数据清洗与回归测试脚本为本地维护工具，不随发布产物分发。文件系统读取范围仅限本 skill 安装目录 references/ 下的产品库清单 products.json 与受信分片 products.part-NNN.json（清单路径必须等于受信安装目录下的 references/products.json，分片按全路径白名单逐个校验，并以 O_NOFOLLOW 方式只读打开）；其余参考文档与脚本同样只从本安装目录读取；不写文件、不访问网络。
+**原始简介**: neural-network privacy risks
 
-**中文介绍**: 中国大陆保险顾问。本 skill 覆盖 8 项能力：保险需求分析（needs_analyzer.py）、产品对比（premium_calculator.py + 本地产品库）、保费计算（premium_calculator.py）、方案设计（plan_designer.py）、保险知识问答（insurance-knowledge.md）、合规要点提示（compliance.md）、朋友圈/社交营销文案生成（agent LLM 生成，无专属脚本）、培训话术支持（agent LLM 生成，无专属脚本）。不提供核保预审、理赔代办、代理人展业工具等能力——这些场景请转人工或调用专业服务。发布产物含 SKILL.md、产品库清单及 16 个只读分片、2 个只读参考文档、3 个运行时入口脚本和 3 个只读加载模块（product_catalog / crx_ci_claims / crx_ci_scope）；数据清洗与回归测试脚本为本地维护工具，不随发布产物分发。文件系统读取范围仅限本 skill 安装目录 references/ 下的产品库清单 products.json 与受信分片 products.part-NNN.json（清单路径必须等于受信安装目录下的 references/products.json，分片按全路径白名单逐个校验，并以 O_NOFOLLOW 方式只读打开）；其余参考文档与脚本同样只从本安装目录读取；不写文件、不访问网络。
+**中文介绍**: neural-network privacy risks
 
 Latest changelog:
-fix(security-audit): pin catalog reads with dirfd and O_NOFOLLOW; normalize spaced exclusions; disclose lowercase treatment mentions; preserve Ansheng Tianping 400 hotline priority logic
+Initial release: introduces a structured audit for neural-network privacy leakage.
 
-**关键词**: 中国大陆保险顾问, 覆盖, 项能力, 保险需求分析（needs, Insurance, Advisor, skill, calculator.py
+- Covers membership inference, memorization, data disclosure, inversion, attribute inference, and representation leakage.
+- Defines controlled evaluation methods, metrics, baselines, and reporting requirements.
+- Sets safeguards for authorized data use, sensitive-data handling, and differential-privacy claims.
+- Requires explicit scope, limitations, mitigations, and residual-risk reporting.
+
+**关键词**: neural-network, privacy, risks, Latest, changelog, Initial, release, introduces
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/ai-insurance-advisor)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-model-privacy-leakage-audit)
 
 ---
 
-## [12. Trading Research Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/trading-research-team)
+## [23. supply-chain-watch](https://clawhub.ai/quorumz/supply-chain-watch)
 
-**Slug**: `trading-research-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 689 | 🧩 4
+**Slug**: `supply-chain-watch`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 33 | 🧩 1
 
-**原始简介**: Builds and back-tests trading strategies with defined risk limits, using coordinated roles for signal generation, market data, risk monitoring, trading, and...
+**原始简介**: Check whether news events threaten a supply chain: ports, shipping lanes, strikes, export controls, factory incidents, weather, sanctions and tariffs, for given suppliers, materials or routes. Use when someone asks about supplier risk, shipping delays, the Red Sea or Suez, chip or mineral export controls, a port strike, or "will this affect our deliveries". Free, no API key.
 
-**中文介绍**: Builds and back-tests trading strategies with defined risk limits, using coordinated roles for signal generation, market data, risk monitoring, trading, and...
+**中文介绍**: Check whether news events threaten a supply chain: ports, shipping lanes, strikes, export controls, factory incidents, weather, sanctions and tariffs, for given suppliers, materials or routes. Use when someone asks about supplier risk, shipping delays, the Red Sea or Suez, chip or mineral export controls, a port strike, or "will this affect our deliveries". Free, no API key.
 
 Latest changelog:
-Builds and back-tests strategy hypotheses with explicit risk limits and a written rejection log.
+First version
 
-**关键词**: Agent, Trading, Research, Team, Configuration, Bundle, Builds, back-tests
+**关键词**: supply-chain-watch, Check, whether, news, events, threaten, supply, chain
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/trading-research-team)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/supply-chain-watch)
 
 ---
 
-## [13. Web Automation Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/web-automation-team)
+## [24. 3MPER0RR-neural-architecture-attack-surface](https://clawhub.ai/3mper0rr/3mper0rr-neural-architecture-attack-surface)
 
-**Slug**: `web-automation-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 739 | 🧩 4
+**Slug**: `3mper0rr-neural-architecture-attack-surface`  
+**Version**: 1.0.0  
+**Stats**: ⭐ 0 | ⬇️ 33 | 🧩 1
 
-**原始简介**: Automates browser tasks across roles to map sites, plan, execute workflows, and verify results on sites without APIs.
+**原始简介**: neural-network architecture and inference
 
-**中文介绍**: Automates browser tasks across roles to map sites, plan, execute workflows, and verify results on sites without APIs.
+**中文介绍**: neural-network architecture and inference
 
 Latest changelog:
-Drives a real browser to gather data and complete workflows on sites with no usable API.
+Introduces a defensive framework for mapping neural-network architecture and inference attack surfaces.
 
-**关键词**: Agent, Web, Automation, Team, Configuration, Bundle, Automates, browser
+- Defines scope, required inputs, and safety rules for authorized reviews.
+- Adds a workflow covering model boundaries, inputs, layers, serialization, outputs, and attack paths.
+- Specifies a structured report format with evidence levels, severity rationale, mitigations, and residual risks.
+- Emphasizes distinguishing architecture facts from assumptions and static findings from confirmed exploits.
+
+**关键词**: neural-network, architecture, inference, Latest, changelog, Introduces, defensive, framework
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/web-automation-team)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/3mper0rr-neural-architecture-attack-surface)
 
 ---
 
-## [14. Technical Writing Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/technical-writing-team)
+## [25. X Profile & Followers Audit (XFeedAPI)](https://clawhub.ai/jiangqizheng/x-profile-followers-audit)
 
-**Slug**: `technical-writing-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 756 | 🧩 4
+**Slug**: `x-profile-followers-audit`  
+**Version**: 0.1.0  
+**Stats**: ⭐ 0 | ⬇️ 33 | 🧩 1
 
-**原始简介**: Transforms codebases into verified reference docs, guides, and runnable examples through a coordinated multi-role team workflow.
+**原始简介**: Audit public X (Twitter) accounts and their followers with XFeedAPI (推特账号分析, 粉丝画像, KOL 筛选). Use when the user wants to vet an influencer or creator, profile a competitor's audience, qualify leads from a follower list, check whether an account is active or verified, or compare several handles by followers, posting activity and engagement. Returns profile metadata, follower pages, and recent-post engagement.
 
-**中文介绍**: Transforms codebases into verified reference docs, guides, and runnable examples through a coordinated multi-role team workflow.
+**中文介绍**: Audit public X (Twitter) accounts and their followers with XFeedAPI (推特账号分析, 粉丝画像, KOL 筛选). Use when the user wants to vet an influencer or creator, profile a competitor's audience, qualify leads from a follower list, check whether an account is active or verified, or compare several handles by followers, posting activity and engagement. Returns profile metadata, follower pages, and recent-post engagement.
 
 Latest changelog:
-Turns a codebase into reference documentation, guides and runnable examples that are verified before they ship.
+Initial release for XFeedAPI profile vetting and follower audience sampling
 
-**关键词**: Agent, Technical, Writing, Team, Configuration, Bundle, Transforms, codebases
+**关键词**: Profile, Followers, Audit, XFeedAPI, public, Twitter, accounts, their
 
 **评分**: 0
 
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/technical-writing-team)
-
----
-
-## [15. Product Design Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/product-design-team)
-
-**Slug**: `product-design-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 766 | 🧩 4
-
-**原始简介**: Transforms product briefs into interface designs and a built, reviewed front end via coordinated design, build, review, and iteration roles.
-
-**中文介绍**: Transforms product briefs into interface designs and a built, reviewed front end via coordinated design, build, review, and iteration roles.
-
-Latest changelog:
-Turns a product brief into interface designs and a built, reviewed front end.
-
-**关键词**: Agent, Product, Design, Team, Configuration, Bundle, Transforms, briefs
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/product-design-team)
-
----
-
-## [16. Skill Publishing Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/skill-publishing-team)
-
-**Slug**: `skill-publishing-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 739 | 🧩 4
-
-**原始简介**: Coordinates skill authoring, testing, security auditing, documentation, and release management to publish installable skill packages to public registries.
-
-**中文介绍**: Coordinates skill authoring, testing, security auditing, documentation, and release management to publish installable skill packages to public registries.
-
-Latest changelog:
-Authors, tests, security-scans, documents and releases installable skill packages to public registries.
-
-**关键词**: Agent, Skill, Publishing, Team, Configuration, Bundle, Coordinates, authoring
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/skill-publishing-team)
-
----
-
-## [17. Open Source Maintainer Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/oss-maintainer-team)
-
-**Slug**: `oss-maintainer-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 749 | 🧩 4
-
-**原始简介**: Manages open source repositories by triaging issues, reviewing code, testing, releasing updates, auditing security, and maintaining documentation.
-
-**中文介绍**: Manages open source repositories by triaging issues, reviewing code, testing, releasing updates, auditing security, and maintaining documentation.
-
-Latest changelog:
-Triages issues, reviews pull requests, writes release notes and keeps documentation current on a public repository.
-
-**关键词**: Agent, Open, Maintainer, Team, Configuration, Bundle, Manages, repositories
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/oss-maintainer-team)
-
----
-
-## [18. Freelance Delivery Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/freelance-delivery-team)
-
-**Slug**: `freelance-delivery-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 741 | 🧩 4
-
-**原始简介**: Scouts, qualifies, proposes, delivers fixed-scope freelance jobs, and monitors payments using a coordinated five-role agent team.
-
-**中文介绍**: Scouts, qualifies, proposes, delivers fixed-scope freelance jobs, and monitors payments using a coordinated five-role agent team.
-
-Latest changelog:
-Finds fixed-scope work, qualifies it, writes the proposal, delivers it and tracks the payment.
-
-**关键词**: Agent, Freelance, Delivery, Team, Configuration, Bundle, Scouts, qualifies
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/freelance-delivery-team)
-
----
-
-## [19. Newsletter Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/newsletter-team)
-
-**Slug**: `newsletter-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 742 | 🧩 4
-
-**原始简介**: Researches, drafts, edits, and schedules newsletters using web and file tools across multiple channels with team role coordination.
-
-**中文介绍**: Researches, drafts, edits, and schedules newsletters using web and file tools across multiple channels with team role coordination.
-
-Latest changelog:
-Researches, writes, edits and schedules a recurring newsletter across several distribution channels.
-
-**关键词**: Agent, Newsletter, Team, Configuration, Bundle, Researches, drafts, edits
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/newsletter-team)
-
----
-
-## [20. Software Delivery Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/software-delivery-team)
-
-**Slug**: `software-delivery-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 735 | 🧩 4
-
-**原始简介**: Manages software delivery by designing, coding, testing, reviewing, auditing security, and releasing code with defined roles and processes.
-
-**中文介绍**: Manages software delivery by designing, coding, testing, reviewing, auditing security, and releasing code with defined roles and processes.
-
-Latest changelog:
-Takes a specification to merged, tested and released code with review and security gates in the path.
-
-**关键词**: Agent, Software, Delivery, Team, Configuration, Bundle, Manages, designing
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/software-delivery-team)
-
----
-
-## [21. Due Diligence Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/due-diligence-team)
-
-**Slug**: `due-diligence-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 718 | 🧩 4
-
-**原始简介**: Assembles a detailed company or project dossier from public sources, tracing every claim to verified evidence through coordinated role workflows.
-
-**中文介绍**: Assembles a detailed company or project dossier from public sources, tracing every claim to verified evidence through coordinated role workflows.
-
-Latest changelog:
-Assembles a company or project dossier from public sources with every claim traced to its evidence.
-
-**关键词**: Agent, Due, Diligence, Team, Configuration, Bundle, Assembles, detailed
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/due-diligence-team)
-
----
-
-## [22. DevOps Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/devops-team)
-
-**Slug**: `devops-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 776 | 🧩 4
-
-**原始简介**: Configures and manages deployment pipelines, infrastructure, monitoring, security audits, backend building, and testing for reliable DevOps operations.
-
-**中文介绍**: Configures and manages deployment pipelines, infrastructure, monitoring, security audits, backend building, and testing for reliable DevOps operations.
-
-Latest changelog:
-Builds and hardens deployment pipelines, infrastructure definitions and service monitoring.
-
-**关键词**: Agent, DevOps, Team, Configuration, Bundle, Configures, manages, deployment
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/devops-team)
-
----
-
-## [23. Crypto Research Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/crypto-research-team)
-
-**Slug**: `crypto-research-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 695 | 🧩 4
-
-**原始简介**: Tracks on-chain activity, market data, and project fundamentals to produce dated crypto research briefs using a coordinated team of specialized agents.
-
-**中文介绍**: Tracks on-chain activity, market data, and project fundamentals to produce dated crypto research briefs using a coordinated team of specialized agents.
-
-Latest changelog:
-Tracks on-chain activity, market structure and project fundamentals, producing dated research briefs.
-
-**关键词**: Agent, Crypto, Research, Team, Configuration, Bundle, Tracks, on-chain
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/crypto-research-team)
-
----
-
-## [24. Bug Bounty Team — Agent Configuration Bundle](https://clawhub.ai/t3ratech/bug-bounty-team)
-
-**Slug**: `bug-bounty-team`  
-**Version**: 0.1.3  
-**Stats**: ⭐ 0 | ⬇️ 899 | 🧩 4
-
-**原始简介**: Comprehensively scope, enumerate, test, validate, and report security findings with specialized roles for thorough bug bounty assessments.
-
-**中文介绍**: Comprehensively scope, enumerate, test, validate, and report security findings with specialized roles for thorough bug bounty assessments.
-
-Latest changelog:
-Scopes a target, enumerates attack surface, validates findings and writes reports that meet triage standards.
-
-**关键词**: Agent, Bug, Bounty, Team, Configuration, Bundle, Comprehensively, scope
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/bug-bounty-team)
-
----
-
-## [25. 礼品管理系统](https://clawhub.ai/super21-bat/gift)
-
-**Slug**: `gift`  
-**Version**: 2.5.1  
-**Stats**: ⭐ 0 | ⬇️ 184 | 🧩 5
-
-**原始简介**: 通过礼品运营 MCP 准备锁量和运营预留、项目草稿与阶段、部门授权、按部门或负责人催报、分发锁量 PDF、催补地址、统计邮寄自提，准备回池、改址和增补待办。Use for gift operations reports, reminders and administrator-reviewed changes.
-
-**中文介绍**: 通过礼品运营 MCP 准备锁量和运营预留、项目草稿与阶段、部门授权、按部门或负责人催报、分发锁量 PDF、催补地址、统计邮寄自提，准备回池、改址和增补待办。Use for gift operations reports, reminders and administrator-reviewed changes.
-
-Latest changelog:
-- 明确锁量待办需由管理员人工核对确认。
-- 补充项目及部门角色变更须按待办返回的确认方式和链接办理；持有完整链接者可免登录处理单笔待办。
-- 更新数量核对待办的链接权限说明：链接授权处理本次操作，并可交由受托人持链接办理。
-
-**关键词**: 礼品管理系统, 通过礼品运营, PDF、催补地址、统计邮寄自提, 准备回池、改址和增补待办, MCP, Use, gift, operations
-
-**评分**: 0
-
-**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/gift)
+**详情地址**: [ClawHub API](https://clawhub.ai/api/v1/skills/x-profile-followers-audit)
 
 ---
 

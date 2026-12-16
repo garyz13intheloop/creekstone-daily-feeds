@@ -1,39 +1,99 @@
 # GitHub Trending 日榜 | 2026-12-16
 
-> 共 6 个项目
+> 共 10 个项目
 
 ## 📑 目录
 
-- [JavaScript](#JavaScript) (2 个项目)
-- [Python](#Python) (2 个项目)
+- [C#](#Csharp) (1 个项目)
+- [Go](#Go) (2 个项目)
+- [HTML](#HTML) (1 个项目)
+- [JavaScript](#JavaScript) (1 个项目)
+- [Python](#Python) (3 个项目)
 - [Shell](#Shell) (1 个项目)
 - [TypeScript](#TypeScript) (1 个项目)
 
 ---
 
-## JavaScript
+## C#
 
-## [1. mksglu/context-mode](https://github.com/mksglu/context-mode)
+## [1. Zaneris/passenger](https://github.com/Zaneris/passenger)
 
-**语言**: JavaScript  
-**Stars**: ⭐ 0 (+968 today) | **Forks**: 🔱 2.7k
+**语言**: C#  
+**Stars**: ⭐ 0 (+521 today) | **Forks**: 🔱 132
 
-**原始描述**: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+**原始描述**: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
-**中文介绍（README总结）**: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+**中文介绍（README总结）**: An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 
-**关键词**: mksglu, context-mode, Free, local, plugin, keeps, tool, output
+**关键词**: An, Zaneris, passenger, open-source, IDE, NET, built, Avalonia
 
 **评分**: 0
 
-**项目地址**: [GitHub](https://github.com/mksglu/context-mode)
+**项目地址**: [GitHub](https://github.com/Zaneris/passenger)
 
 ---
 
-## [2. openai/plugins](https://github.com/openai/plugins)
+## Go
+
+## [2. aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
+**语言**: Go  
+**Stars**: ⭐ 0 (+77 today) | **Forks**: 🔱 1.1k
+
+**原始描述**: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+
+**中文介绍（README总结）**: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+
+**关键词**: aquasecurity, trivy, Find, vulnerabilities, misconfigurations, secrets, SBOM, containers
+
+**评分**: 0
+
+**项目地址**: [GitHub](https://github.com/aquasecurity/trivy)
+
+---
+
+## [3. gofiber/fiber](https://github.com/gofiber/fiber)
+
+**语言**: Go  
+**Stars**: ⭐ 0 (+124 today) | **Forks**: 🔱 2.3k
+
+**原始描述**: ⚡️ Express inspired web framework written in Go
+
+**中文介绍（README总结）**: ⚡️ Express inspired web framework written in Go
+
+**关键词**: ⚡️, gofiber, fiber, Express, inspired, web, framework, written
+
+**评分**: 0
+
+**项目地址**: [GitHub](https://github.com/gofiber/fiber)
+
+---
+
+## HTML
+
+## [4. shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
+**语言**: HTML  
+**Stars**: ⭐ 0 (+899 today) | **Forks**: 🔱 7.0k
+
+**原始描述**: from vibe coding to agentic engineering - practice makes claude perfect
+
+**中文介绍（README总结）**: from vibe coding to agentic engineering - practice makes claude perfect
+
+**关键词**: shanraisshan, vibe, coding, agentic, engineering, practice, makes, claude
+
+**评分**: 0
+
+**项目地址**: [GitHub](https://github.com/shanraisshan/claude-code-best-practice)
+
+---
+
+## JavaScript
+
+## [5. openai/plugins](https://github.com/openai/plugins)
 
 **语言**: JavaScript  
-**Stars**: ⭐ 0 (+106 today) | **Forks**: 🔱 1.2k
+**Stars**: ⭐ 0 (+621 today) | **Forks**: 🔱 1.2k
 
 **原始描述**: OpenAI Plugins
 
@@ -49,10 +109,10 @@
 
 ## Python
 
-## [3. BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## [6. BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 **语言**: Python  
-**Stars**: ⭐ 0 (+1.7k today) | **Forks**: 🔱 2.9k
+**Stars**: ⭐ 0 (+2.6k today) | **Forks**: 🔱 3.1k
 
 **原始描述**: Autonomous Hacking Agent for Red Team
 
@@ -66,29 +126,46 @@
 
 ---
 
-## [4. NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+## [7. jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
 
 **语言**: Python  
-**Stars**: ⭐ 0 (+672 today) | **Forks**: 🔱 62.6k
+**Stars**: ⭐ 0 (+170 today) | **Forks**: 🔱 2.3k
 
-**原始描述**: The agent that grows with you
+**原始描述**: 
 
-**中文介绍（README总结）**: The agent that grows with you
+**中文介绍（README总结）**: 
 
-**关键词**: Agent, NousResearch, hermes-agent, grows, Hermes, Desktop, self-improving, built
+**关键词**: of, RAG, jamwithai, Mother, Project, Phase, Systems, arXiv
 
 **评分**: 0
 
-**项目地址**: [GitHub](https://github.com/NousResearch/hermes-agent)
+**项目地址**: [GitHub](https://github.com/jamwithai/production-agentic-rag-course)
+
+---
+
+## [8. vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
+
+**语言**: Python  
+**Stars**: ⭐ 0 (+6 today) | **Forks**: 🔱 3.1k
+
+**原始描述**: Community maintained hardware plugin for vLLM on Huawei Ascend
+
+**中文介绍（README总结）**: Community maintained hardware plugin for vLLM on Huawei Ascend
+
+**关键词**: vllm-project, vllm-ascend, Community, maintained, hardware, plugin, vLLM, Huawei
+
+**评分**: 0
+
+**项目地址**: [GitHub](https://github.com/vllm-project/vllm-ascend)
 
 ---
 
 ## Shell
 
-## [5. mattpocock/skills](https://github.com/mattpocock/skills)
+## [9. mattpocock/skills](https://github.com/mattpocock/skills)
 
 **语言**: Shell  
-**Stars**: ⭐ 0 (+953 today) | **Forks**: 🔱 29.6k
+**Stars**: ⭐ 0 (+1.3k today) | **Forks**: 🔱 29.7k
 
 **原始描述**: Skills for Real Engineers. Straight from my .agents directory.
 
@@ -104,10 +181,10 @@
 
 ## TypeScript
 
-## [6. heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+## [10. heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
 **语言**: TypeScript  
-**Stars**: ⭐ 0 (+3.2k today) | **Forks**: 🔱 10.1k
+**Stars**: ⭐ 0 (+2.1k today) | **Forks**: 🔱 10.2k
 
 **原始描述**: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
